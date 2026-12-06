@@ -1,6 +1,2 @@
 <?php
-function base_url($path ='')
-{
-    global $config;
-    return rtrim( $config['base_url'], '/') . '/' . ltrim($path, '/');
-}
+$config['base_url'] = 'http://localhost/dpwl_Tiara065/';
