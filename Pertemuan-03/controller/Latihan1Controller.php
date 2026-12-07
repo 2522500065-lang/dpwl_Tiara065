@@ -1,11 +1,10 @@
 <?php
-//require_once 'model/Latihan1Model.php';
-class Latihan1Controller 
+
+class Latihan1Controller extends Controller
 {
-    public function index()
-    {
-        $model = new Latihan1Model();
-        $datasmhs = $model->getAllMhs();
-        require_once './view/latihan1view.php';
-    }
-}
+    public function model($modelName)
+            {
+                $data['datamhs'] = $this->load->model('Latihan1Model')->getAllMhs();
+                $this->load->view('latihan1view', $data);
+            }
+        };
